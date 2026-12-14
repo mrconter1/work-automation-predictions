@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Work Automation Predictions
 
-## Getting Started
+A small web page that lists professions in Sweden and tries to say when each could be automated.
 
-First, run the development server:
+## What it is
+
+Each job card shows a short description and rates the job on how common it is in Sweden, its salary level and how much a human is needed for it. Clicking a card opens the details, and a search box filters jobs by title.
+
+## Status
+
+Early prototype. The data in `src/data/jobs.ts` holds 5 jobs (web developer, YouTuber, prosecutor, recycling worker, translator), and the automation timeframe and its justification are not filled in yet, so the page shows them as missing.
+
+## How to run
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Built with Next.js 15, Tailwind CSS and shadcn/ui components.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Layout
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `src/app/page.tsx` - the page with search and job grid
+- `src/components/` - header, footer, search bar, job card and grid
+- `src/data/jobs.ts` - the job list and its fields
